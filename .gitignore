@@ -1,6 +1,7 @@
 # Python virtual environment
 venv/
 .env/
+venv/bin
 
 # Python cache
 __pycache__/
